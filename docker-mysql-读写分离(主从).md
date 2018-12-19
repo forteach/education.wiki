@@ -122,12 +122,16 @@
 * 查询主库和从库的容器IP
 
     > docker inspect --format='{{.NetworkSettings.IPAddress}}'    mysql_master
+    >
     > #master
-    172.17.0.45
+    >
+    > 172.17.0.45
 
     > docker inspect --format='{{.NetworkSettings.IPAddress}}'    mysql_slave
+    >
     > #slave
-    172.17.0.44
+    >
+    > 172.17.0.44
 
 * 进入`sql`命令行
     > docker exec -it mysql_master /bin/bash

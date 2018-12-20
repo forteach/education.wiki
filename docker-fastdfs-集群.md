@@ -58,3 +58,5 @@ docker run -d --name fdfs_storage \
  -e GROUP_NAME=group2 zjg23/fastdfs:2.0 \
  sh /usr/local/src/storage.sh
 ```
+* 参考
+  * [地址](http://www.voidcn.com/article/p-henmynqs-boc.html)

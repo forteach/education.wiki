@@ -5,8 +5,9 @@ mkdir -p /home/fastdfs/{tracker,storage};#这两个路径用来挂载到docker�
 cd fastdfs_in_docker;
 docker build -t zjg23/fastdfs:2.0 .;  #构建镜像
 ```
-#### 构建 `tracker,192.168.5.128`上执行
+#### 构建 `tracker`
 ```shell
+#192.168.5.128上执行
 docker run -d --name fdfs_tracker \ 
  -v /home/yy/d/dfs/tracker:/export/fastdfs/tracker \
  --restart always --net=host \

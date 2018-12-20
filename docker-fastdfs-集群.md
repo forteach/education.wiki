@@ -59,4 +59,4 @@ docker run -d --name fdfs_storage \
  sh /usr/local/src/storage.sh
 ```
 * 参考
-  * [地址](http://www.voidcn.com/article/p-henmynqs-boc.html)
+  * [地址](http://www.voidcn.com/article/p-henmynqs-boc.html)(http://www.voidcn.com/article/p-henmynqs-boc.html)

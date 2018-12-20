@@ -3,6 +3,8 @@
 ##### 配置
 * 配置数据库
   * [docker mysql 主从复制](https://github.com/forteach/education/wiki/docker-mysql-%E8%AF%BB%E5%86%99%E5%88%86%E7%A6%BB(%E4%B8%BB%E4%BB%8E))
+* docker fastdfs 集群搭建
+  * [docker fastdfs](https://github.com/forteach/education/wiki/docker-fastdfs-%E9%9B%86%E7%BE%A4)
 ---
 ##### 接口
 * 课程章节

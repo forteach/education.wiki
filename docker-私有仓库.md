@@ -9,7 +9,7 @@ docker pull registry
 > 启动镜像
 
 ```shell
-docker run -d -p 5000:5000 -v /data/myregistry:/var/lib/registry registry
+docker run --name my_registry -d -p 5000:5000 --restart=always -v /home/yy/d/myregistry:/var/lib/registry registry
 # 验证
 curl -X GET http://127.0.0.1:5000/v2/_catalog
 ```

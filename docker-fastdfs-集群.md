@@ -8,7 +8,7 @@ docker build -t zjg23/fastdfs:2.0 .;  #构建镜像
 #### 构建 `tracker`
 ```shell
 #192.168.5.128上执行
-docker run -d --name fdfs_tracker \ 
+docker run -d --name fdfs_tracker \
  -v /home/yy/d/dfs/tracker:/export/fastdfs/tracker \
  --restart always --net=host \
  -e TRACKER_BASE_PATH=/export/fastdfs/tracker \
@@ -19,8 +19,9 @@ docker run -d --name fdfs_tracker \
 ```shell
 # 2.3.1 192.168.5.129上执行：
 docker run -d --name fdfs_storage \
+ --restart=always \
  -v /home/yy/d/dfs/storage:/export/fastdfs/storage \
- --net=host -e STORAGE_PORT=23001 \ 
+ --net=host -e STORAGE_PORT=23001 \
  -e STORAGE_BASE_PATH=/export/fastdfs/storage \
  -e STORAGE_PATH0=/export/fastdfs/storage \
  -e TRACKER_SERVER=192.168.5.128:22123 \
@@ -29,6 +30,7 @@ docker run -d --name fdfs_storage \
  /usr/local/src/storage.sh
 # 2.3.2 192.168.5.130上执行：
 docker run -d --name fdfs_storage \
+ --restart=always \
  -v /home/fastdfs/storage:/export/fastdfs/storage \
  --net=host -e STORAGE_PORT=23001 \
  -e STORAGE_BASE_PATH=/export/fastdfs/storage \
@@ -39,6 +41,7 @@ docker run -d --name fdfs_storage \
  /usr/local/src/storage.sh
 # 2.3.3 192.168.5.131上执行：
 docker run -d --name fdfs_storage \
+ --restart=always \
  -v /home/fastdfs/storage:/export/fastdfs/storage \
  --net=host -e STORAGE_PORT=23001 \
  -e STORAGE_BASE_PATH=/export/fastdfs/storage \
@@ -49,6 +52,7 @@ docker run -d --name fdfs_storage \
  /usr/local/src/storage.sh
 # 2.3.4 192.168.5.132上执行：
 docker run -d --name fdfs_storage \
+ --restart=always \
  -v /home/fastdfs/storage:/export/fastdfs/storage \
  --net=host -e STORAGE_PORT=23001 \
  -e STORAGE_BASE_PATH=/export/fastdfs/storage \
